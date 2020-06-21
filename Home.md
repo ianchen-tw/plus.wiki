@@ -7,23 +7,23 @@
 
 > :rocket: 圖案代表的是目前的階段 
 
-+ :rocket: **[建立架構](https://github.com/ianre657/plus/wiki/%E5%BB%BA%E7%AB%8B%E6%9E%B6%E6%A7%8B%E6%9C%9F)**: 確定要哪些套件或是功能。比如說 後端技術線選擇，開發/測試方式，文件系統。還有確定一下未來 N+ 後端要有哪些功能。 
++ :rocket: **[建立架構](https://github.com/ianre657/plus/wiki/%E5%BB%BA%E7%AB%8B%E6%9E%B6%E6%A7%8B%E6%9C%9F)**: 確定要哪些套件或是功能。比如說 後端技術線選擇，開發/測試方式，文件系統。還有確定一下未來 NCTU+ 後端要有哪些功能。 
 
 + **基礎程式碼轉移**：將過去有的功能轉移到不同的 api 節點中。
 + **整合**：跟前端整合我們真正開出的資料要長成哪些格式 ，並且撰寫新的資料匯入微服務，將過去的資料獲取方式跟新的爬蟲整合，一併開成一個新服務來互相連結。
-+ **上線**：研究一下整個 deploy 的流程，會先採用自己在外面架伺服器的方式去測試。
++ **上線**：研究一下整個部署流程，會先採用自己在外面架伺服器的方式去測試。
 
 ## 開發方式
 
 #### 如何加入開發
 
-請到 [issue](https://github.com/ianre657/plus/issues) 裡面開一個 issue 說要加入成為 collabrtor，讓大家的工作更容易被彼此知道。
+請到 [issue](https://github.com/ianre657/plus/issues) 裡面開一個 issue 說要加入成為協作者(collabrtor)，讓大家的工作更容易被彼此知道。
 
 #### 任務分配 & 開發方式
 
 使用 github 內建的 issue tracker 來做工作分配，這樣跟 repo 綁在一起也會比較好做事。
 
-以 master branch 做為主要的後端狀態，但為了避免混亂，master branch 會鎖定權限，請針對不同的功能開 branch 自行開發。功能完成之後請開 Pull request 到 master 中。並且要有其他人進行簡單的 review 之後才能合併分支。
+以 master branch 做為主要的後端狀態，但為了避免混亂，master branch 會鎖定權限，請針對不同的功能開分支自行開發。功能完成之後請開 Pull request 到 master brnach 中。並且要有其他人進行簡單的審核後才能合併分支。
 
 #### 文件跟撰寫檔案
 
